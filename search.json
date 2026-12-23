@@ -23,28 +23,28 @@
   {
     "objectID": "fun.html",
     "href": "fun.html",
-    "title": "Beyond Work",
+    "title": "Beyond Tech",
     "section": "",
     "text": "A sentence or two about what you’re like outside school and work."
   },
   {
     "objectID": "fun.html#seasonal-work",
     "href": "fun.html#seasonal-work",
-    "title": "Beyond Work",
+    "title": "Beyond Tech",
     "section": "Seasonal Work",
     "text": "Seasonal Work\nJob / Place | Season, Year\nWhat you did and what made it interesting."
   },
   {
     "objectID": "fun.html#travel",
     "href": "fun.html#travel",
-    "title": "Beyond Work",
+    "title": "Beyond Tech",
     "section": "Travel",
     "text": "Travel\nPlaces you’ve been and a highlight or two.\n\n\n\n\n\n\nCaption one\n\n\n\n\n\n\n\nCaption two\n\n\n\n\n\n\n\nCaption three"
   },
   {
     "objectID": "fun.html#hobbies",
     "href": "fun.html#hobbies",
-    "title": "Beyond Work",
+    "title": "Beyond Tech",
     "section": "Hobbies",
     "text": "Hobbies\n\nHobby one\nHobby two\nHobby three"
   },
@@ -60,20 +60,27 @@
     "href": "projects.html",
     "title": "Projects",
     "section": "",
-    "text": "A sentence or two about the project, what you did, and what you found."
+    "text": "The purpose of this project was to explore a topic I was passionate about, create a literary review, and then translate it into a relevant or adjacent analysis. For the proxy analysis, I chose to use two machine learning models, and one deep learning model to predict whether an adolescent would learn or not learn a task using EEG data.\nPDF of report GitHub Repository"
   },
   {
-    "objectID": "projects.html#project-one",
-    "href": "projects.html#project-one",
+    "objectID": "projects.html#ai-and-the-cognative-paradox-for-adolescents-report",
+    "href": "projects.html#ai-and-the-cognative-paradox-for-adolescents-report",
     "title": "Projects",
     "section": "",
-    "text": "A sentence or two about the project, what you did, and what you found."
+    "text": "The purpose of this project was to explore a topic I was passionate about, create a literary review, and then translate it into a relevant or adjacent analysis. For the proxy analysis, I chose to use two machine learning models, and one deep learning model to predict whether an adolescent would learn or not learn a task using EEG data.\nPDF of report GitHub Repository"
   },
   {
-    "objectID": "projects.html#project-two",
-    "href": "projects.html#project-two",
+    "objectID": "projects.html#dashboard-for-health-educators-gaps-in-menstrual-health-education",
+    "href": "projects.html#dashboard-for-health-educators-gaps-in-menstrual-health-education",
     "title": "Projects",
-    "section": "Project Two",
-    "text": "Project Two\nA sentence or two about the project."
+    "section": "Dashboard for Health Educators: Gaps in Menstrual Health Education",
+    "text": "Dashboard for Health Educators: Gaps in Menstrual Health Education\nThe purpose of the dashboard is to bridge the gaps between what students are learning in school, what they need to know about menstrual health, and what educators are able to teach given the states policies and curriculum. The dashboard is designed to be a resource for health educators to 1) identify gaps in menstrual health education and 2)provide them with the necessary tools and research to address those gaps. It is a prototype and is still in progress.\nLink to Dashboard GitHub Repository"
+  },
+  {
+    "objectID": "projects.html#learning-platform-for-students",
+    "href": "projects.html#learning-platform-for-students",
+    "title": "Projects",
+    "section": "Learning Platform for Students",
+    "text": "Learning Platform for Students\nAs a student learning Deep Forecasting with time series data, I wanted to create a platform that would allow students to learn and practice various time series forecasting methods. The website is designed to create a big picture view of the methods, while simplifying basic decision making by answering questions like: “What is the best first model to try for this dataset?”, “What are the parameters I can adjust, and when do I adjust them?”, and “What is the skeleton code for this model?”. It incorporates a “back to the future” theme in order to keep students engaged. Enjoy!\nLink to Learning Platform GitHub Repository"
   }
 ]
