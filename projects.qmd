@@ -2,10 +2,14 @@
 title: "Projects"
 ---
 
-## Project One
+## Ai and the Cognative Paradox for Adolescents Report
 
 A sentence or two about the project, what you did, and what you found.
 
-## Project Two
+## Dashboard for Health Educators: Gaps in Menstrual Health Education
+
+A sentence or two about the project.
+
+## Learning Platform for Students
 
 A sentence or two about the project.
