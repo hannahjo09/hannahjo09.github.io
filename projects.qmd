@@ -2,14 +2,34 @@
 title: "Projects"
 ---
 
+## Family Navigator Program Data Pipeline
+
+This project is in progress for a client. The link below is to a repository that contains a duplicate folder of the files used for this project, and uses synthetic data to demonstrate the pipeline. The Family Navigator Program (FNP) is a program designed to support families in navigating the early intervention process for children with hearing loss. The program aims to ensure that children are screened, diagnosed, and enrolled in early intervention services in a timely manner. The project involves scraping for new data, cleaning and transforming the data, loading it into a database for analysis, and then reporting the results effectively to the client. The pipeline is designed to be automated and scalable, allowing for efficient processing of large datasets.
+
+[Pseudo Dashboard for Synthetic Data](https://hannahjo09.github.io/family_navigator_asc/)
+
+[GitHub Repository](https://github.com/hannahjo09/family_navigator_asc.git)
+
 ## Ai and the Cognative Paradox for Adolescents Report
 
-A sentence or two about the project, what you did, and what you found.
+The purpose of this project was to explore a topic I was passionate about, create a literary review, and then translate it into a relevant or adjacent analysis. For the proxy analysis, I chose to use two machine learning models, and one deep learning model to predict whether an adolescent would learn or not learn a task using EEG data.
+
+[PDF of report](https://github.com/hannahjo09/cog_load/blob/main/adv_ml_report.pdf)
+
+[GitHub Repository](https://github.com/hannahjo09/cog_load)
 
 ## Dashboard for Health Educators: Gaps in Menstrual Health Education
 
-A sentence or two about the project.
+The purpose of the dashboard is to bridge the gaps between what students are learning in school, what they need to know about menstrual health, and what educators are able to teach given the states policies and curriculum. The dashboard is designed to be a resource for health educators to 1) identify gaps in menstrual health education and 2)provide them with the necessary tools and research to address those gaps. It is a prototype and is still in progress.
+
+[Link to Dashboard](link)
+
+[GitHub Repository](https://github.com/hannahjo09/health_edu_text_mining.git)
 
 ## Learning Platform for Students
 
-A sentence or two about the project.
+As a student learning Deep Forecasting with time series data, I wanted to create a platform that would allow students to learn and practice various time series forecasting methods. The website is designed to create a big picture view of the methods, while simplifying basic decision making by answering questions like: "What is the best first model to try for this dataset?", "What are the parameters I can adjust, and when do I adjust them?", and "What is the skeleton code for this model?". It incorporates a "back to the future" theme in order to keep students engaged. Enjoy!
+
+[Link to Learning Platform](link)
+
+[GitHub Repository](https://github.com/hannahjo09/deep_forecasting.git)
